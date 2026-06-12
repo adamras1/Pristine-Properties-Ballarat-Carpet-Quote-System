@@ -1,0 +1,4 @@
+-keep class com.pristineproperties.quotecalculator.data.** { *; }
+-keepattributes *Annotation*
+-dontwarn io.ktor.**
+-dontwarn kotlinx.serialization.**
